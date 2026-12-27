@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [LLM-Control-Plane](https://github.com/rishika1099/LLM-Control-Plane), where it is developed further. Its code, results and history are in [`sources/LLM-Gateway`](https://github.com/rishika1099/LLM-Control-Plane/tree/main/sources/LLM-Gateway).
+
 # LLM Gateway
 
 What happens to a client's quota when you add a second gateway? This project runs two Python HTTP servers and measures how shared state changes admission, duplicate inference and failure recovery. The default experiments use simulated models and require only Python 3.9+.
